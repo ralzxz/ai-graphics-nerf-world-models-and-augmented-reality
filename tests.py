@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from ray_generator import running_example as ray_running_example
+from ray_generator import running_example as ray_running_example, phone_ray_example
 from volume_render import running_example as vr_running_example
 from nerf_toy import VoxelGrid, render_grid, backward_grid, ring_camera
 import nerf_bug
@@ -109,9 +109,18 @@ def test_view_coverage_diagnose_and_fix():
     _checks += 1
 
 
+def test_phone_ray_lab1():
+    f_px, dir_cam, norm_dir = phone_ray_example()
+    check("Lab 1.4 POCO X7 Pro estimated f_px", f_px, 3076.7371, tol=1e-3)
+    check_vec("Lab 1.4 phone ray, camera-space (unnormalised)", dir_cam, (0.2496, 0.3328, -1.0), tol=1e-4)
+    check_vec("Lab 1.4 phone ray, normalised", norm_dir, (0.2305, 0.3073, -0.9233), tol=1e-4)
+    check("Lab 1.4 normalised phone ray has unit length", float(np.linalg.norm(norm_dir)), 1.0, tol=1e-9)
+
+
 if __name__ == "__main__":
     test_ray_generator()
     test_volume_render()
     test_backward_matches_finite_difference()
     test_view_coverage_diagnose_and_fix()
+    test_phone_ray_lab1()
     print(f"\nALL CHECKS PASSED ({_checks} ok)")

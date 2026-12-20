@@ -55,8 +55,30 @@ def running_example():
     return dir_cam, norm_dir
 
 
+def phone_ray_example():
+    """Lab 1.4 verification: POCO X7 Pro rear main camera (1x) EXIF
+    (3072x4096 portrait, FocalLength=4.941 mm, FocalLengthIn35mmFilm=26 mm),
+    diagonal-based focal length f_px = (26 / sqrt(36^2 + 24^2)) * 5120,
+    principal point (1536, 2048), chosen upper-right pixel (2304, 1024)."""
+    width, height = 3072.0, 4096.0
+    f_35mm = 26.0
+    diag_35mm = float(np.hypot(36.0, 24.0))
+    diag_px = float(np.hypot(width, height))
+    f_px = (f_35mm / diag_35mm) * diag_px
+    cx, cy = width / 2.0, height / 2.0
+    u, v = 2304.0, 1024.0
+    dir_cam = pixel_to_camera_dir(u, v, f_px, f_px, cx, cy)
+    norm_dir = dir_cam / np.linalg.norm(dir_cam)
+    return f_px, dir_cam, norm_dir
+
+
 if __name__ == "__main__":
     dir_cam, norm_dir = running_example()
     print(f"pixel (400, 240), f=100, principal point (320, 240)")
     print(f"unnormalised camera-space direction = ({dir_cam[0]:.3f}, {dir_cam[1]:.3f}, {dir_cam[2]:.3f})")
     print(f"normalised direction                = ({norm_dir[0]:.3f}, {norm_dir[1]:.3f}, {norm_dir[2]:.3f})")
+
+    f_px, p_dir, p_norm = phone_ray_example()
+    print(f"\nLab 1.4 -- POCO X7 Pro (3072x4096, f_35mm=26mm -> f={f_px:.4f} px), pixel (2304, 1024), c=(1536, 2048)")
+    print(f"unnormalised camera-space direction = ({p_dir[0]:.4f}, {p_dir[1]:.4f}, {p_dir[2]:.4f})")
+    print(f"normalised direction                = ({p_norm[0]:.4f}, {p_norm[1]:.4f}, {p_norm[2]:.4f})")
