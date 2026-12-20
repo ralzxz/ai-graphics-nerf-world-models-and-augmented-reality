@@ -161,3 +161,12 @@ python verify_ar_app.py             # -> ALL CHECKS PASSED (10 ok)
 | `ar_app/` screenshots | `screenshots/m5_ar_overview.png`, `m5_ar_infopanel_en.png`, `m5_ar_infopanel_id.png`, `m5_ar_quizmode.png` -- real renders from the check above | 2026-09-06 | same |
 | `../../figures/make_figures_m5.py` | **run green** -- writes `m5_fig1_pinhole_ray.pdf`, `m5_fig2_volume_compositing.pdf`, `m5_fig3_view_coverage.pdf` (re-runs `nerf_bug.py`, ~10 s) | 2026-09-06 | same |
 | Real device AR session (WebXR/Scene Viewer/Quick Look) | **not yet tested on physical hardware** -- see "Known deviations" item 4 | -- | -- |
+
+## Student Toolchain & Verification Log
+
+- **OS:** Windows 11 (`Windows-11-10.0.26300-SP0`)
+- **Python:** `3.12.0` (`.venv`: `numpy 2.5.5`, `pygltflib 1.16.5`, `matplotlib 3.11.2`)
+- **Desktop Browser (local AR app check):** Brave `1.101.67` (Chromium 159)
+- **Mobile AR Device & Browser (Lab 3 physical AR target):** POCO X7 Pro (Android) + Google Chrome (Scene Viewer / WebXR) — *(physical AR session will be recorded in Lab 3)*
+- **Date recorded:** `2026-12-20`
+- **Baseline check:** `python tests.py` -> `ALL CHECKS PASSED (17 ok)` (`analytic vs finite-difference gradient max|err| = 4.89e-11`, `8-view vs 2-view novel-view PSNR gap = 2.71 dB`)
