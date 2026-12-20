@@ -1,0 +1,18 @@
+# Starter bawaan
+__pycache__/
+*.pyc
+out/
+
+# Virtual environment lokal
+.venv/
+venv/
+
+# File internal & referensi lokal (jangan ikut push ke repo publik)
+AGENTS.md
+docs/
+
+# File sementara / OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
