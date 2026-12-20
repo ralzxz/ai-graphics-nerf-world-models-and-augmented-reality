@@ -1,0 +1,840 @@
+{
+  "dataset_name": "COLMAP South Building (24-view balanced subset)",
+  "provenance": {
+    "source_dataset": "South Building (128 images, UNC Chapel Hill)",
+    "author_credit": "Christopher Zach; distributed as an official COLMAP sample dataset (Schoenberger & Frahm, 'Structure-from-Motion Revisited', CVPR 2016)",
+    "source_url": "https://colmap.github.io/datasets.html",
+    "usage_note": "Curated 24-view 360-degree subset used for Module 5 Lab 1.2 multi-view building capture documentation alongside capture.py's deterministic 8-view synthetic fallback; raw 466 MB dataset is kept locally in dataset/ (git-ignored)."
+  },
+  "exif_sample": {
+    "width": 3072,
+    "height": 2304,
+    "Make": "Panasonic",
+    "Model": "DMC-TZ3",
+    "DateTime": "2008:09:21 22:51:36",
+    "DateTimeOriginal": "2008:09:21 22:51:36",
+    "FocalLength": 4.6,
+    "FocalLengthIn35mmFilm": 28.0,
+    "ExposureTime": 0.0125,
+    "FNumber": 3.3
+  },
+  "colmap_camera_original": {
+    "camera_id": 1,
+    "model": "SIMPLE_RADIAL",
+    "width": 3072,
+    "height": 2304,
+    "params": [
+      2559.68,
+      1536.0,
+      1152.0,
+      -0.0204997
+    ],
+    "fx": 2559.68,
+    "fy": 2559.68,
+    "cx": 1536.0,
+    "cy": 1152.0,
+    "k1": -0.0204997
+  },
+  "colmap_camera_preview": {
+    "model": "SIMPLE_RADIAL",
+    "width": 640,
+    "height": 480,
+    "scale_from_original": 0.208333,
+    "fx": 533.2667,
+    "fy": 533.2667,
+    "cx": 320.0,
+    "cy": 240.0,
+    "k1": -0.0204997
+  },
+  "coverage_summary": {
+    "total_source_views": 128,
+    "n_selected_views": 24,
+    "azimuth_min_deg": 13.35,
+    "azimuth_max_deg": 359.68,
+    "azimuth_span_deg": 342.36,
+    "angular_gap_min_deg": 12.18,
+    "angular_gap_mean_deg": 15.0,
+    "angular_gap_max_deg": 17.64,
+    "radius_xz_min": 2.622,
+    "radius_xz_mean": 3.494,
+    "radius_xz_max": 4.899,
+    "height_y_min": -0.828,
+    "height_y_mean": 0.044,
+    "height_y_max": 1.162
+  },
+  "ring_centroid_world": [
+    -0.09946,
+    0.02086,
+    0.06337
+  ],
+  "frames": [
+    {
+      "index": 1,
+      "source_file": "P1180334.JPG",
+      "preview_file": "images/view_01_P1180334.JPG",
+      "image_id": 98,
+      "target_azimuth_deg": 15.0,
+      "azimuth_deg": 13.35,
+      "radius_xz": 3.6158,
+      "height_y": 0.2523,
+      "position_world": [
+        3.41856,
+        0.2523,
+        0.89851
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.166271,
+          -0.288695,
+          -0.942873
+        ],
+        [
+          0.304789,
+          0.894315,
+          -0.327575
+        ],
+        [
+          0.937794,
+          -0.341843,
+          -0.060708
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "source_file": "P1180337.JPG",
+      "preview_file": "images/view_02_P1180337.JPG",
+      "image_id": 70,
+      "target_azimuth_deg": 30.0,
+      "azimuth_deg": 29.57,
+      "radius_xz": 3.533,
+      "height_y": 0.5488,
+      "position_world": [
+        2.9734,
+        0.54878,
+        1.80673
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.536934,
+          -0.243084,
+          -0.807843
+        ],
+        [
+          0.251397,
+          0.867977,
+          -0.42827
+        ],
+        [
+          0.805295,
+          -0.433043,
+          -0.404936
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "source_file": "P1180161.JPG",
+      "preview_file": "images/view_03_P1180161.JPG",
+      "image_id": 126,
+      "target_azimuth_deg": 45.0,
+      "azimuth_deg": 44.99,
+      "radius_xz": 3.0945,
+      "height_y": 0.7245,
+      "position_world": [
+        2.08919,
+        0.72453,
+        2.25094
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.714675,
+          -0.180867,
+          -0.675667
+        ],
+        [
+          0.218868,
+          0.859652,
+          -0.461622
+        ],
+        [
+          0.664331,
+          -0.477792,
+          -0.574786
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "source_file": "P1180344.JPG",
+      "preview_file": "images/view_04_P1180344.JPG",
+      "image_id": 63,
+      "target_azimuth_deg": 60.0,
+      "azimuth_deg": 61.53,
+      "radius_xz": 2.8596,
+      "height_y": 0.8379,
+      "position_world": [
+        1.26365,
+        0.83792,
+        2.57722
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.931359,
+          -0.043207,
+          -0.361527
+        ],
+        [
+          0.140267,
+          0.873717,
+          -0.465772
+        ],
+        [
+          0.335997,
+          -0.484511,
+          -0.807683
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "source_file": "P1180166.JPG",
+      "preview_file": "images/view_05_P1180166.JPG",
+      "image_id": 125,
+      "target_azimuth_deg": 75.0,
+      "azimuth_deg": 74.19,
+      "radius_xz": 2.8947,
+      "height_y": 0.908,
+      "position_world": [
+        0.68933,
+        0.90797,
+        2.84854
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.95535,
+          -0.074157,
+          -0.286017
+        ],
+        [
+          0.096743,
+          0.836133,
+          -0.539928
+        ],
+        [
+          0.279187,
+          -0.543491,
+          -0.791625
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "source_file": "P1180169.JPG",
+      "preview_file": "images/view_06_P1180169.JPG",
+      "image_id": 37,
+      "target_azimuth_deg": 90.0,
+      "azimuth_deg": 91.33,
+      "radius_xz": 2.8907,
+      "height_y": 0.9384,
+      "position_world": [
+        -0.16665,
+        0.93838,
+        2.95325
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.997773,
+          -0.030003,
+          -0.059569
+        ],
+        [
+          0.010309,
+          0.813004,
+          -0.582167
+        ],
+        [
+          0.065896,
+          -0.581485,
+          -0.810884
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "source_file": "P1180172.JPG",
+      "preview_file": "images/view_07_P1180172.JPG",
+      "image_id": 86,
+      "target_azimuth_deg": 105.0,
+      "azimuth_deg": 103.52,
+      "radius_xz": 3.2886,
+      "height_y": 1.1618,
+      "position_world": [
+        -0.86806,
+        1.16178,
+        3.26085
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.999841,
+          -0.013892,
+          -0.011288
+        ],
+        [
+          -0.003385,
+          0.766005,
+          -0.642826
+        ],
+        [
+          0.017577,
+          -0.642685,
+          -0.76593
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "source_file": "P1180177.JPG",
+      "preview_file": "images/view_08_P1180177.JPG",
+      "image_id": 119,
+      "target_azimuth_deg": 120.0,
+      "azimuth_deg": 120.22,
+      "radius_xz": 3.3562,
+      "height_y": 0.9264,
+      "position_world": [
+        -1.78876,
+        0.92641,
+        2.96338
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.985136,
+          0.048992,
+          0.164631
+        ],
+        [
+          -0.057372,
+          0.809559,
+          -0.584228
+        ],
+        [
+          -0.161901,
+          -0.58499,
+          -0.794715
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "source_file": "P1180181.JPG",
+      "preview_file": "images/view_09_P1180181.JPG",
+      "image_id": 68,
+      "target_azimuth_deg": 135.0,
+      "azimuth_deg": 134.44,
+      "radius_xz": 3.757,
+      "height_y": 0.8921,
+      "position_world": [
+        -2.72973,
+        0.89209,
+        2.74603
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.927125,
+          0.115316,
+          0.356564
+        ],
+        [
+          -0.117332,
+          0.814315,
+          -0.56844
+        ],
+        [
+          -0.355906,
+          -0.568852,
+          -0.741441
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "source_file": "P1180185.JPG",
+      "preview_file": "images/view_10_P1180185.JPG",
+      "image_id": 58,
+      "target_azimuth_deg": 150.0,
+      "azimuth_deg": 151.99,
+      "radius_xz": 4.3094,
+      "height_y": 0.7105,
+      "position_world": [
+        -3.90409,
+        0.7105,
+        2.08707
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.63108,
+          0.199255,
+          0.749688
+        ],
+        [
+          -0.252626,
+          0.860968,
+          -0.44149
+        ],
+        [
+          -0.733427,
+          -0.468008,
+          -0.493003
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "source_file": "P1180189.JPG",
+      "preview_file": "images/view_11_P1180189.JPG",
+      "image_id": 128,
+      "target_azimuth_deg": 165.0,
+      "azimuth_deg": 165.18,
+      "radius_xz": 4.8153,
+      "height_y": 0.4901,
+      "position_world": [
+        -4.75456,
+        0.49014,
+        1.29498
+      ],
+      "camera_to_world_rotation": [
+        [
+          -0.32213,
+          0.27395,
+          0.906192
+        ],
+        [
+          -0.266291,
+          0.892347,
+          -0.364425
+        ],
+        [
+          -0.908472,
+          -0.358703,
+          -0.214501
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "source_file": "P1180305.JPG",
+      "preview_file": "images/view_12_P1180305.JPG",
+      "image_id": 76,
+      "target_azimuth_deg": 180.0,
+      "azimuth_deg": 178.63,
+      "radius_xz": 4.8989,
+      "height_y": 0.0861,
+      "position_world": [
+        -4.99701,
+        0.08611,
+        0.18031
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.044682,
+          0.301367,
+          0.952462
+        ],
+        [
+          -0.303066,
+          0.912571,
+          -0.274527
+        ],
+        [
+          -0.951923,
+          -0.276392,
+          0.132109
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "source_file": "P1180197.JPG",
+      "preview_file": "images/view_13_P1180197.JPG",
+      "image_id": 27,
+      "target_azimuth_deg": 195.0,
+      "azimuth_deg": 194.97,
+      "radius_xz": 4.6485,
+      "height_y": -0.3184,
+      "position_world": [
+        -4.59022,
+        -0.31838,
+        -1.13724
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.481902,
+          0.253,
+          0.838905
+        ],
+        [
+          -0.290147,
+          0.94947,
+          -0.119672
+        ],
+        [
+          -0.826792,
+          -0.185736,
+          0.530958
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "source_file": "P1180312.JPG",
+      "preview_file": "images/view_14_P1180312.JPG",
+      "image_id": 4,
+      "target_azimuth_deg": 210.0,
+      "azimuth_deg": 208.89,
+      "radius_xz": 4.2703,
+      "height_y": -0.6364,
+      "position_world": [
+        -3.8383,
+        -0.6364,
+        -1.99984
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.748104,
+          0.148491,
+          0.646755
+        ],
+        [
+          -0.169658,
+          0.985049,
+          -0.029916
+        ],
+        [
+          -0.641527,
+          -0.087347,
+          0.762111
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "source_file": "P1180315.JPG",
+      "preview_file": "images/view_15_P1180315.JPG",
+      "image_id": 40,
+      "target_azimuth_deg": 225.0,
+      "azimuth_deg": 223.49,
+      "radius_xz": 3.4487,
+      "height_y": -0.7454,
+      "position_world": [
+        -2.60135,
+        -0.7454,
+        -2.31025
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.98048,
+          0.042321,
+          0.19201
+        ],
+        [
+          -0.050482,
+          0.998009,
+          0.037812
+        ],
+        [
+          -0.190027,
+          -0.046767,
+          0.980664
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "source_file": "P1180207.JPG",
+      "preview_file": "images/view_16_P1180207.JPG",
+      "image_id": 93,
+      "target_azimuth_deg": 240.0,
+      "azimuth_deg": 239.79,
+      "radius_xz": 2.9335,
+      "height_y": -0.7946,
+      "position_world": [
+        -1.57572,
+        -0.79455,
+        -2.47158
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.979321,
+          0.046766,
+          0.196836
+        ],
+        [
+          -0.048681,
+          0.998802,
+          0.004899
+        ],
+        [
+          -0.196371,
+          -0.01438,
+          0.980424
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "source_file": "P1180210.JPG",
+      "preview_file": "images/view_17_P1180210.JPG",
+      "image_id": 3,
+      "target_azimuth_deg": 255.0,
+      "azimuth_deg": 254.81,
+      "radius_xz": 2.7151,
+      "height_y": -0.8263,
+      "position_world": [
+        -0.81094,
+        -0.82635,
+        -2.55684
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.994658,
+          0.018352,
+          0.101581
+        ],
+        [
+          -0.017931,
+          0.999826,
+          -0.005057
+        ],
+        [
+          -0.101656,
+          0.003209,
+          0.994814
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "source_file": "P1180213.JPG",
+      "preview_file": "images/view_18_P1180213.JPG",
+      "image_id": 69,
+      "target_azimuth_deg": 270.0,
+      "azimuth_deg": 272.44,
+      "radius_xz": 2.6222,
+      "height_y": -0.8282,
+      "position_world": [
+        0.01239,
+        -0.82823,
+        -2.55645
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.998941,
+          0.009839,
+          0.044944
+        ],
+        [
+          -0.011926,
+          0.998851,
+          0.046414
+        ],
+        [
+          -0.044436,
+          -0.046901,
+          0.997911
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "source_file": "P1180215.JPG",
+      "preview_file": "images/view_19_P1180215.JPG",
+      "image_id": 24,
+      "target_azimuth_deg": 285.0,
+      "azimuth_deg": 284.64,
+      "radius_xz": 2.6659,
+      "height_y": -0.8169,
+      "position_world": [
+        0.57436,
+        -0.81686,
+        -2.51601
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.984531,
+          -0.027696,
+          -0.173006
+        ],
+        [
+          0.031426,
+          0.999328,
+          0.018862
+        ],
+        [
+          0.172368,
+          -0.024007,
+          0.98474
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "source_file": "P1180218.JPG",
+      "preview_file": "images/view_20_P1180218.JPG",
+      "image_id": 65,
+      "target_azimuth_deg": 300.0,
+      "azimuth_deg": 301.91,
+      "radius_xz": 2.8112,
+      "height_y": -0.7535,
+      "position_world": [
+        1.38634,
+        -0.75348,
+        -2.3231
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.879441,
+          -0.115792,
+          -0.46171
+        ],
+        [
+          0.100893,
+          0.993267,
+          -0.056926
+        ],
+        [
+          0.465193,
+          0.00348,
+          0.885203
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "source_file": "P1180221.JPG",
+      "preview_file": "images/view_21_P1180221.JPG",
+      "image_id": 59,
+      "target_azimuth_deg": 315.0,
+      "azimuth_deg": 314.8,
+      "radius_xz": 3.3548,
+      "height_y": -0.7568,
+      "position_world": [
+        2.26445,
+        -0.75678,
+        -2.31714
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.758383,
+          -0.142625,
+          -0.636013
+        ],
+        [
+          0.158649,
+          0.986812,
+          -0.032118
+        ],
+        [
+          0.632206,
+          -0.076545,
+          0.77101
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "source_file": "P1180327.JPG",
+      "preview_file": "images/view_22_P1180327.JPG",
+      "image_id": 104,
+      "target_azimuth_deg": 330.0,
+      "azimuth_deg": 328.29,
+      "radius_xz": 3.514,
+      "height_y": -0.5997,
+      "position_world": [
+        2.88994,
+        -0.59969,
+        -1.78369
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.728598,
+          -0.189329,
+          -0.658255
+        ],
+        [
+          0.238798,
+          0.970954,
+          -0.014951
+        ],
+        [
+          0.641966,
+          -0.146296,
+          0.752647
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "source_file": "P1180143.JPG",
+      "preview_file": "images/view_23_P1180143.JPG",
+      "image_id": 23,
+      "target_azimuth_deg": 345.0,
+      "azimuth_deg": 344.1,
+      "radius_xz": 3.8312,
+      "height_y": -0.3382,
+      "position_world": [
+        3.58519,
+        -0.33822,
+        -0.98626
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.486767,
+          -0.24253,
+          -0.839188
+        ],
+        [
+          0.296547,
+          0.949512,
+          -0.102404
+        ],
+        [
+          0.821655,
+          -0.199013,
+          0.534112
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "source_file": "P1180148.JPG",
+      "preview_file": "images/view_24_P1180148.JPG",
+      "image_id": 114,
+      "target_azimuth_deg": 0.0,
+      "azimuth_deg": 359.68,
+      "radius_xz": 3.7231,
+      "height_y": -0.0141,
+      "position_world": [
+        3.62355,
+        -0.01408,
+        0.04254
+      ],
+      "camera_to_world_rotation": [
+        [
+          0.168554,
+          -0.276531,
+          -0.946109
+        ],
+        [
+          0.302738,
+          0.927972,
+          -0.217295
+        ],
+        [
+          0.938052,
+          -0.249796,
+          0.24013
+        ]
+      ]
+    }
+  ]
+}

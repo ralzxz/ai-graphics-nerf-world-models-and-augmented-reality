@@ -170,3 +170,13 @@ python verify_ar_app.py             # -> ALL CHECKS PASSED (10 ok)
 - **Mobile AR Device & Browser (Lab 3 physical AR target):** POCO X7 Pro (Android) + Google Chrome (Scene Viewer / WebXR) — *(physical AR session will be recorded in Lab 3)*
 - **Date recorded:** `2026-12-20`
 - **Baseline check:** `python tests.py` -> `ALL CHECKS PASSED (17 ok)` (`analytic vs finite-difference gradient max|err| = 4.89e-11`, `8-view vs 2-view novel-view PSNR gap = 2.71 dB`)
+
+### Lab 1.2 Multi-View Capture & Provenance
+
+- **Selected multi-view building dataset:** 24 evenly spaced views (selected from 128 images) of **South Building (UNC Chapel Hill)** stored as lightweight previews (`640x480`, `2.02 MB` total), pose/intrinsics manifest, and visual contact sheet under `data/south_building_subset/` (`images/`, `manifest.json`, `contact_sheet.png`), regenerated deterministically via `python select_capture_subset.py`.
+- **Coverage & camera calibration (from COLMAP `sparse/`):**
+  - Camera model: `SIMPLE_RADIAL`, original resolution `3072x2304`, `f = 2559.68 px`, principal point `(1536.0, 1152.0)`, radial distortion `k1 = -0.0204997` (preview-scaled `640x480`: `f = 533.27 px`, `c = (320.0, 240.0)`).
+  - EXIF sample: `Panasonic DMC-TZ3`, `FocalLength = 4.6 mm` (`35mm eq: 28.0 mm`).
+  - Angular & spatial coverage across the 24 selected views: full `360 deg` loop (`13.35 deg` .. `359.68 deg`), mean angular gap `15.00 deg`, max angular gap `17.64 deg`, horizontal radius `2.622 .. 4.899`, camera height `Y = -0.828 .. 1.162` (COLMAP world units).
+- **Provenance & transparency:** South Building is a public benchmark dataset captured by Christopher Zach (UNC Chapel Hill) and distributed as an official COLMAP sample dataset (Schönberger & Frahm, *"Structure-from-Motion Revisited"*, CVPR 2016; `https://colmap.github.io/datasets.html`). It is used here transparently as a curated real-building multi-view input rather than claiming original on-site photography; the full 466 MB raw archive (`dataset/south-building/`) is kept locally and excluded via `.gitignore`.
+- **Deterministic fallback verified:** `python capture.py` was also executed and verified to generate the 8-view synthetic ring (`view_000.ppm` .. `view_315.ppm` + `poses.json`) in `data/pusaka_capture/` for the NumPy-only Lab 2 pipeline.
